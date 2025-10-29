@@ -1,0 +1,22 @@
+{
+  "url": "https://tempch4t-d4d27cb026d4.herokuapp.com/login",
+  "resposta_http": {
+    "status_code": 403,
+    "status_text": "Forbidden",
+    "url_final": "https://tempch4t-d4d27cb026d4.herokuapp.com/login",
+    "headers": {
+      "content-length": "13",
+      "content-type": "text/plain",
+      "date": "Wed, 29 Oct 2025 18:00:50 GMT"
+    },
+    "encoding": "ISO-8859-1",
+    "content_length": 13,
+    "content_type": "text/plain",
+    "content_preview": "Access denied",
+    "redirects": 0,
+    "cookies": {}
+  },
+  "head_html": {
+    "erro": "Tag <head> não encontrada"
+  }
+}
