@@ -1,0 +1,10 @@
+{
+  "erro": "Status code: 403",
+  "mensagem": "Access denied",
+  "url": "https://g1.globo.com/",
+  "headers": {
+    "content-length": "13",
+    "content-type": "text/plain",
+    "date": "Wed, 29 Oct 2025 18:08:12 GMT"
+  }
+}

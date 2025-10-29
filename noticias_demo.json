@@ -1,0 +1,278 @@
+{
+  "tipo": "demo_mockado",
+  "motivo": "Sites Globo bloqueiam scraping com 403 Forbidden",
+  "data_coleta": "2025-10-29 18:09:18",
+  "total_noticias": 30,
+  "noticias": [
+    {
+      "id": 23,
+      "titulo": "OMS alerta sobre aumento de casos de dengue",
+      "categoria": "G1 - Saúde",
+      "link": "https://g1.globo.com/saúde/2025/10/29/oms-alerta-sobre-aumento-de-casos-de-dengue-23.html",
+      "horario": "10h40",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: OMS alerta sobre aumento de casos de dengue..."
+    },
+    {
+      "id": 13,
+      "titulo": "Startups brasileiras recebem investimentos recordes",
+      "categoria": "G1 - Tecnologia",
+      "link": "https://g1.globo.com/tecnologia/2025/10/29/startups-brasileiras-recebem-investimentos-recordes-13.html",
+      "horario": "14h00",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Startups brasileiras recebem investimentos recordes..."
+    },
+    {
+      "id": 29,
+      "titulo": "Ásia registra crescimento econômico acima do esperado",
+      "categoria": "G1 - Mundo",
+      "link": "https://g1.globo.com/mundo/2025/10/29/ásia-registra-crescimento-econômico-acima-do-esperado-29.html",
+      "horario": "14h40",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Ásia registra crescimento econômico acima do esperado..."
+    },
+    {
+      "id": 28,
+      "titulo": "Europa anuncia pacote de investimentos em energia renovável",
+      "categoria": "G1 - Mundo",
+      "link": "https://g1.globo.com/mundo/2025/10/29/europa-anuncia-pacote-de-investimentos-em-energia-renovável-28.html",
+      "horario": "14h00",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Europa anuncia pacote de investimentos em energia renovável..."
+    },
+    {
+      "id": 22,
+      "titulo": "Pesquisa brasileira desenvolve novo tratamento para diabetes",
+      "categoria": "G1 - Saúde",
+      "link": "https://g1.globo.com/saúde/2025/10/29/pesquisa-brasileira-desenvolve-novo-tratamento-para-diabetes-22.html",
+      "horario": "10h00",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Pesquisa brasileira desenvolve novo tratamento para diabetes..."
+    },
+    {
+      "id": 2,
+      "titulo": "Presidente anuncia pacote de medidas econômicas",
+      "categoria": "G1 - Política",
+      "link": "https://g1.globo.com/política/2025/10/29/presidente-anuncia-pacote-de-medidas-econômicas-2.html",
+      "horario": "06h40",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Presidente anuncia pacote de medidas econômicas..."
+    },
+    {
+      "id": 3,
+      "titulo": "Senado debate reforma tributária nesta quarta-feira",
+      "categoria": "G1 - Política",
+      "link": "https://g1.globo.com/política/2025/10/29/senado-debate-reforma-tributária-nesta-quarta-feira-3.html",
+      "horario": "07h20",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Senado debate reforma tributária nesta quarta-feira..."
+    },
+    {
+      "id": 26,
+      "titulo": "Líderes mundiais se reúnem para discutir mudanças climáticas",
+      "categoria": "G1 - Mundo",
+      "link": "https://g1.globo.com/mundo/2025/10/29/líderes-mundiais-se-reúnem-para-discutir-mudanças-climáticas-26.html",
+      "horario": "12h40",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Líderes mundiais se reúnem para discutir mudanças climáticas..."
+    },
+    {
+      "id": 20,
+      "titulo": "Copa do Brasil define semifinalistas",
+      "categoria": "G1 - Esportes",
+      "link": "https://g1.globo.com/esportes/2025/10/29/copa-do-brasil-define-semifinalistas-20.html",
+      "horario": "08h40",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Copa do Brasil define semifinalistas..."
+    },
+    {
+      "id": 17,
+      "titulo": "Flamengo vence clássico e assume liderança do campeonato",
+      "categoria": "G1 - Esportes",
+      "link": "https://g1.globo.com/esportes/2025/10/29/flamengo-vence-clássico-e-assume-liderança-do-campeonato-17.html",
+      "horario": "06h40",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Flamengo vence clássico e assume liderança do campeonato..."
+    },
+    {
+      "id": 12,
+      "titulo": "Inteligência artificial revoluciona setor de saúde",
+      "categoria": "G1 - Tecnologia",
+      "link": "https://g1.globo.com/tecnologia/2025/10/29/inteligência-artificial-revoluciona-setor-de-saúde-12.html",
+      "horario": "13h20",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Inteligência artificial revoluciona setor de saúde..."
+    },
+    {
+      "id": 27,
+      "titulo": "Conflito internacional entra em nova fase de negociações",
+      "categoria": "G1 - Mundo",
+      "link": "https://g1.globo.com/mundo/2025/10/29/conflito-internacional-entra-em-nova-fase-de-negociações-27.html",
+      "horario": "13h20",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Conflito internacional entra em nova fase de negociações..."
+    },
+    {
+      "id": 6,
+      "titulo": "Dólar fecha em alta e bolsa tem queda de 0,5%",
+      "categoria": "G1 - Economia",
+      "link": "https://g1.globo.com/economia/2025/10/29/dólar-fecha-em-alta-e-bolsa-tem-queda-de-05-6.html",
+      "horario": "09h20",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Dólar fecha em alta e bolsa tem queda de 0,5%..."
+    },
+    {
+      "id": 9,
+      "titulo": "Mercado de trabalho mostra sinais de recuperação",
+      "categoria": "G1 - Economia",
+      "link": "https://g1.globo.com/economia/2025/10/29/mercado-de-trabalho-mostra-sinais-de-recuperação-9.html",
+      "horario": "11h20",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Mercado de trabalho mostra sinais de recuperação..."
+    },
+    {
+      "id": 1,
+      "titulo": "Congresso aprova nova lei de incentivo à tecnologia",
+      "categoria": "G1 - Política",
+      "link": "https://g1.globo.com/política/2025/10/29/congresso-aprova-nova-lei-de-incentivo-à-tecnologia-1.html",
+      "horario": "06h00",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Congresso aprova nova lei de incentivo à tecnologia..."
+    },
+    {
+      "id": 24,
+      "titulo": "Hospitais ampliam atendimento em todo o país",
+      "categoria": "G1 - Saúde",
+      "link": "https://g1.globo.com/saúde/2025/10/29/hospitais-ampliam-atendimento-em-todo-o-país-24.html",
+      "horario": "11h20",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Hospitais ampliam atendimento em todo o país..."
+    },
+    {
+      "id": 25,
+      "titulo": "Descoberta científica pode revolucionar tratamento de câncer",
+      "categoria": "G1 - Saúde",
+      "link": "https://g1.globo.com/saúde/2025/10/29/descoberta-científica-pode-revolucionar-tratamento-de-câncer-25.html",
+      "horario": "12h00",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Descoberta científica pode revolucionar tratamento de câncer..."
+    },
+    {
+      "id": 18,
+      "titulo": "CBF anuncia mudanças no calendário do futebol",
+      "categoria": "G1 - Esportes",
+      "link": "https://g1.globo.com/esportes/2025/10/29/cbf-anuncia-mudanças-no-calendário-do-futebol-18.html",
+      "horario": "07h20",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: CBF anuncia mudanças no calendário do futebol..."
+    },
+    {
+      "id": 16,
+      "titulo": "Seleção Brasileira convoca jogadores para próximos jogos",
+      "categoria": "G1 - Esportes",
+      "link": "https://g1.globo.com/esportes/2025/10/29/seleção-brasileira-convoca-jogadores-para-próximos-jogos-16.html",
+      "horario": "06h00",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Seleção Brasileira convoca jogadores para próximos jogos..."
+    },
+    {
+      "id": 5,
+      "titulo": "Ministro da Fazenda apresenta relatório de crescimento do PIB",
+      "categoria": "G1 - Política",
+      "link": "https://g1.globo.com/política/2025/10/29/ministro-da-fazenda-apresenta-relatório-de-crescimento-do-pib-5.html",
+      "horario": "08h40",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Ministro da Fazenda apresenta relatório de crescimento do PIB..."
+    },
+    {
+      "id": 19,
+      "titulo": "Atleta brasileiro conquista medalha em campeonato mundial",
+      "categoria": "G1 - Esportes",
+      "link": "https://g1.globo.com/esportes/2025/10/29/atleta-brasileiro-conquista-medalha-em-campeonato-mundial-19.html",
+      "horario": "08h00",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Atleta brasileiro conquista medalha em campeonato mundial..."
+    },
+    {
+      "id": 21,
+      "titulo": "Ministério da Saúde lança nova campanha de vacinação",
+      "categoria": "G1 - Saúde",
+      "link": "https://g1.globo.com/saúde/2025/10/29/ministério-da-saúde-lança-nova-campanha-de-vacinação-21.html",
+      "horario": "09h20",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Ministério da Saúde lança nova campanha de vacinação..."
+    },
+    {
+      "id": 10,
+      "titulo": "Setor de tecnologia cresce 15% no trimestre",
+      "categoria": "G1 - Economia",
+      "link": "https://g1.globo.com/economia/2025/10/29/setor-de-tecnologia-cresce-15-no-trimestre-10.html",
+      "horario": "12h00",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Setor de tecnologia cresce 15% no trimestre..."
+    },
+    {
+      "id": 8,
+      "titulo": "Inflação tem leve queda no último mês, aponta IBGE",
+      "categoria": "G1 - Economia",
+      "link": "https://g1.globo.com/economia/2025/10/29/inflação-tem-leve-queda-no-último-mês-aponta-ibge-8.html",
+      "horario": "10h40",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Inflação tem leve queda no último mês, aponta IBGE..."
+    },
+    {
+      "id": 14,
+      "titulo": "5G chega a mais 50 cidades brasileiras",
+      "categoria": "G1 - Tecnologia",
+      "link": "https://g1.globo.com/tecnologia/2025/10/29/5g-chega-a-mais-50-cidades-brasileiras-14.html",
+      "horario": "14h40",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: 5G chega a mais 50 cidades brasileiras..."
+    },
+    {
+      "id": 4,
+      "titulo": "STF retoma julgamento sobre questões ambientais",
+      "categoria": "G1 - Política",
+      "link": "https://g1.globo.com/política/2025/10/29/stf-retoma-julgamento-sobre-questões-ambientais-4.html",
+      "horario": "08h00",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: STF retoma julgamento sobre questões ambientais..."
+    },
+    {
+      "id": 11,
+      "titulo": "Nova versão do Python traz melhorias significativas",
+      "categoria": "G1 - Tecnologia",
+      "link": "https://g1.globo.com/tecnologia/2025/10/29/nova-versão-do-python-traz-melhorias-significativas-11.html",
+      "horario": "12h40",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Nova versão do Python traz melhorias significativas..."
+    },
+    {
+      "id": 7,
+      "titulo": "Banco Central anuncia nova taxa Selic",
+      "categoria": "G1 - Economia",
+      "link": "https://g1.globo.com/economia/2025/10/29/banco-central-anuncia-nova-taxa-selic-7.html",
+      "horario": "10h00",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Banco Central anuncia nova taxa Selic..."
+    },
+    {
+      "id": 30,
+      "titulo": "ONU debate novas resoluções sobre direitos humanos",
+      "categoria": "G1 - Mundo",
+      "link": "https://g1.globo.com/mundo/2025/10/29/onu-debate-novas-resoluções-sobre-direitos-humanos-30.html",
+      "horario": "15h20",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: ONU debate novas resoluções sobre direitos humanos..."
+    },
+    {
+      "id": 15,
+      "titulo": "Criptomoedas voltam a subir após período de queda",
+      "categoria": "G1 - Tecnologia",
+      "link": "https://g1.globo.com/tecnologia/2025/10/29/criptomoedas-voltam-a-subir-após-período-de-queda-15.html",
+      "horario": "15h20",
+      "data": "2025-10-29",
+      "resumo": "Leia mais sobre: Criptomoedas voltam a subir após período de queda..."
+    }
+  ]
+}
