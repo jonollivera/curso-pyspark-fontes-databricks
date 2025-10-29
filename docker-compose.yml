@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  pyspark-app:
+    build: .
+    container_name: pyspark-vendas-demo
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
+      - ./main.py:/app/main.py
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python main.py
